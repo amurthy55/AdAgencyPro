@@ -1,0 +1,4 @@
+fonts-noto
+fonts-noto-color-emoji
+fonts-liberation
+fonts-dejavu-core

@@ -1,0 +1,16 @@
+# No LFS needed for AI Poster Editor files
+# All files are small and should be tracked normally by Git
+
+# Text files
+*.md text
+*.txt text
+*.py text
+*.json text
+
+# Image files (small, under 25MB)
+*.png binary
+*.jpg binary
+*.jpeg binary
+
+# No LFS tracking needed
+# Remove all LFS filters since our files are small

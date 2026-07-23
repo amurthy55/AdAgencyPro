@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.windsurf/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output folders and generated artifacts
+OUtputs/
+outputs/
+*.png
+*.jpg
+*.jpeg
+!_assets/.gitkeep
+
+# Alternate build files not needed for deployment
+Dockerfile
+requirements_*.txt
+
+# Old/backup app variants and helper scripts not needed for deployment
+app_docker.py
+app_flask.py
+app_gradio.py
+app_hf_simple.py
+app_minimal.py
+app_streamlit.py
+*_deploy.py
+*_package/
+docker_package/
+flask_package/
+hf_deploy_package/
+streamlit_package/
+static_package/
+final_hf_package/
+templates/
+templates_flask/
+index.html
+test_index.html
+
+# Fix/helper scripts generated during development
+add_*.py
+clean_*.py
+deploy_*.py
+docker_deploy.py
+extract_metadata_from_poster.py
+final_deploy_package.py
+fix_*.py
+flask_deploy.py
+huggingface_deploy.py
+quick_start.py
+static_deploy.py
+streamlit_deploy.py
+
+# Notebooks and large files
+*.ipynb
+newNotebook.ipynb
+LATEST_AI_POSTER_GENERATOR_12Jan2026.ipynb
+working-sdxl-pipeline.ipynb
+working-sdxl-pipeline_WINDSURF_BACKUP.ipynb
+working-sdxl-pipeline _MINIMAL.ipynb
+professional_sdxl_poster_pipeline.ipynb
+
+# Docs not needed in deployed repo
+README_Phase1.md
+PIPELINE_COMPARISON.md
+DEPLOY_HF.md
+poster_metadata.json
+background*.png
+edited_poster.png
+enhanced_poster.png
+final_poster*.png
